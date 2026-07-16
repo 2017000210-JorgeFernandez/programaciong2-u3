@@ -1,0 +1,31 @@
+Algoritmo act1eje1
+	
+	Definir numeroFila, numeroColumna Como Entero
+	
+	
+	Definir matrizIdentidad Como Entero
+	Dimension matrizIdentidad[4,4]
+	
+	
+	Para numeroFila <- 1 Hasta 4 Hacer
+		Para numeroColumna <- 1 Hasta 4 Hacer
+			
+			Si numeroFila = numeroColumna Entonces
+				
+				matrizIdentidad[numeroFila,numeroColumna] <- 1
+			SiNo
+			
+				matrizIdentidad[numeroFila,numeroColumna] <- 0
+			FinSi
+		FinPara
+	FinPara
+	
+	
+	Escribir "Matriz Identidad"
+	Para numeroFila <- 1 Hasta 4 Hacer
+		Para numeroColumna <- 1 Hasta 4 Hacer
+			Escribir Sin Saltar matrizIdentidad[numeroFila,numeroColumna], " "
+		FinPara
+		Escribir ""
+	FinPara
+FinAlgoritmo
